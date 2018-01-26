@@ -1,0 +1,24 @@
+Welcome to the DE3-ROB1-GP wiki!
+
+FRANKA
+======
+
+Controller web interface can be accessed with: 
+Username: _robin_ 
+Password: *panda* 
+
+1. Brakes are on when shutdown.  
+2. When booting arm flashes yellow. When booted it will be solid yellow (locked mode).  
+
+To unlock brakes:
+
+1. Once booted, ensure E-stop is down. 
+2. On web controller, open the brakes (bottom right).  
+3. To switch to movement mode, release the E-stop. 
+
+White light means the robot is in movement mode; when E-stop is pressed the light goes yellow and the brakes are engaged.
+
+When gripping the manipulator, the robot will automatically go into gravity compensation mode.
+
+When designing motion controllers, we are recommended to use impedance control, not high gain control. This will mean we can reduce the stiffness of the arm when moving making it safer for collaborative environments.
+
