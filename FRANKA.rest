@@ -2,7 +2,7 @@ Common information
 ==================
 
 Controller web interface can be accessed with: 
-Username: _robin_ 
+Username: *robin*
 Password: *panda* 
 
 1. Brakes are on when shutdown.  
