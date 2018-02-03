@@ -1,3 +1,13 @@
-Generally the set up procedure follows the guide provided on the `FRANKA documentation website`_.
+FRANKA Networking
 
-.. _ https://frankaemika.github.io/docs/installation.html
++------------+------------+-----------+ 
+| Device     | Header 2   | Header 3  | 
++============+============+===========+ 
+| body row 1 | column 2   | column 3  | 
++------------+------------+-----------+ 
+| body row 2 | Cells may span columns.| 
++------------+------------+-----------+ 
+| body row 3 | Cells may  | - Cells   | 
++------------+ span rows. | - contain | 
+| body row 4 |            | - blocks. | 
++------------+------------+-----------+
