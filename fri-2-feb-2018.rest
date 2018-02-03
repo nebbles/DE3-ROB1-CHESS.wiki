@@ -15,10 +15,12 @@ Library installs:
 2. franka_ros
 
 
-$ git clone
-will give you the whole repository.
+.. DANGER::
+   Beware killer rabbits!
 
-After the clone, you can list the tags with $ git tag -l and then checkout a specific tag:
+To install from source, you may need to use the following commands:
 
-$ git checkout tags/<tag_name>
+* ``$ git clone`` will give you the whole repository.
+* ``$ git tag -l`` will list available tags.
+* ``$ git checkout tags/<tag_name>`` will allow you to change code to a specific tag, ``<tag_name>``.
 
